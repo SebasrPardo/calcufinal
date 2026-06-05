@@ -1,0 +1,5 @@
+streamlit
+sympy
+plotly
+google-adk 
+python-dotenv
